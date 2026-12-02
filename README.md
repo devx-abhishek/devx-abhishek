@@ -10,7 +10,7 @@
 
 # 👋 Hey, I'm Abhishek Kumar
 
-### Platform Engineer | Cloud Infrastructure | DevOps | SRE
+### Platform Engineer | Cloud Infrastructure | DevOps
 
 **Engineering platforms that scale. Automating infrastructure that lasts.**
 
