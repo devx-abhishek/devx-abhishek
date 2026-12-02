@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:142B4A,100:2563EB&height=220&section=header&text=DEVX-ABHISHEK&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=PLATFORM%20ENGINEERING%20%7C%20CLOUD%20%7C%20SRE&descAlignY=58&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:142B4A,100:2563EB&height=220&section=header&text=DEVX-ABHISHEK&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=PLATFORM%20ENGINEERING%20%7C%20CLOUD%20%7C%20DevOps&descAlignY=58&descSize=15" width="100%"/>
 
 # 👋 Hey, I'm Abhishek 
 
@@ -35,7 +35,7 @@ I enjoy solving infrastructure challenges, simplifying complex deployments, and 
 - 🏗️ Infrastructure automation using **Terraform**
 - 🔐 Cloud security, IAM, and workload identity
 - ⚙️ CI/CD, GitOps, and deployment automation
-- 📊 Observability, reliability, and SRE practices
+- 📊 Observability, reliability, and DevOps practices
 - 🤖 Exploring AI infrastructure and cloud governance
 
 ## `$ tech-stack`
@@ -93,7 +93,7 @@ A production-oriented microservices platform exploring modern DevOps and cloud-n
 - Advanced Kubernetes internals & platform engineering
 - Multi-cloud architecture and security
 - GitOps and progressive delivery
-- SRE, observability & production reliability
+- DevOps, observability & production reliability
 - AI infrastructure, LLM platforms & governance
 
 ## `$ github-stats`
